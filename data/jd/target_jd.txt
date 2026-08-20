@@ -1,0 +1,9 @@
+Senior Python Engineer - Target Job Description
+
+Role Requirements:
+* B.S. or M.S. in Computer Science, Software Engineering, or related degree.
+* 5+ years of experience as a Senior Python Engineer or Software Engineer.
+* Expert proficiency in Python, Pydantic, FastAPI, and PostgreSQL.
+* Experience with Docker, CI/CD pipelines, and AWS cloud deployment.
+* Proven track record building robust REST APIs and scalable backend microservices.
+* Strong knowledge of unit testing, clean architecture, and deterministic data processing.

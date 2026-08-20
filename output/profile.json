@@ -1,0 +1,140 @@
+{
+  "source_file": "data/resumes/sample_valid.pdf",
+  "fields": [
+    {
+      "field_id": "EDU-DEG-01",
+      "category": "Education",
+      "status": "FOUND",
+      "value": "B.S. in Computer Science - Stanford University (2020)",
+      "evidence": "B.S. in Computer Science - Stanford University (2020)",
+      "source_section": "Education",
+      "log_reason": null
+    },
+    {
+      "field_id": "EDU-YR-01",
+      "category": "Education",
+      "status": "FOUND",
+      "value": "2020",
+      "evidence": "2020",
+      "source_section": "Education",
+      "log_reason": null
+    },
+    {
+      "field_id": "EMAIL-01",
+      "category": "Contact",
+      "status": "FOUND",
+      "value": "alex.mercer@example.com",
+      "evidence": "alex.mercer@example.com",
+      "source_section": "FullText",
+      "log_reason": null
+    },
+    {
+      "field_id": "EXP-ROLE-01",
+      "category": "Experience",
+      "status": "FOUND",
+      "value": "Senior Python Engineer - CloudScale Solutions",
+      "evidence": "Senior Python Engineer - CloudScale Solutions",
+      "source_section": "Experience",
+      "log_reason": null
+    },
+    {
+      "field_id": "LOC-01",
+      "category": "Contact",
+      "status": "FOUND",
+      "value": "San Francisco, CA",
+      "evidence": "San Francisco, CA",
+      "source_section": "FullText",
+      "log_reason": null
+    },
+    {
+      "field_id": "NAME-01",
+      "category": "Header",
+      "status": "FOUND",
+      "value": "Alex Mercer",
+      "evidence": "Alex Mercer",
+      "source_section": "Header",
+      "log_reason": null
+    },
+    {
+      "field_id": "PHONE-01",
+      "category": "Contact",
+      "status": "FOUND",
+      "value": "+1-555-019-2834",
+      "evidence": "+1-555-019-2834",
+      "source_section": "FullText",
+      "log_reason": null
+    },
+    {
+      "field_id": "PROJ-CERT-01",
+      "category": "Projects",
+      "status": "FOUND",
+      "value": "AWS Certified Solutions Architect | Distributed Task Queue Engine",
+      "evidence": "AWS Certified Solutions Architect | Distributed Task Queue Engine",
+      "source_section": "Projects",
+      "log_reason": null
+    },
+    {
+      "field_id": "SKILLS-LIST",
+      "category": "Skills",
+      "status": "FOUND",
+      "value": "Python, FastAPI, Pydantic, PostgreSQL, Docker, AWS, REST APIs, Git, Pytest",
+      "evidence": "Python, FastAPI, Pydantic, PostgreSQL, Docker, AWS, REST APIs, Git, Pytest",
+      "source_section": "Skills",
+      "log_reason": null
+    },
+    {
+      "field_id": "URL-01",
+      "category": "Contact",
+      "status": "FOUND",
+      "value": "linkedin.com/in/alexmercer-dev",
+      "evidence": "linkedin.com/in/alexmercer-dev",
+      "source_section": "FullText",
+      "log_reason": null
+    }
+  ],
+  "fit_score": 100.0,
+  "fit_report": [
+    {
+      "requirement": "+ years of experience as a Senior Python Engineer or Software Engineer.",
+      "match_status": "MATCHED",
+      "explanation": "Matched skill token(s) 'python' in candidate skills list.",
+      "evidence_ref": "SKILLS-LIST: 'Python, FastAPI, Pydantic, PostgreSQL, Docker, AWS, REST APIs, Git, Pytest'",
+      "confidence": 1.0
+    },
+    {
+      "requirement": "B.S. or M.S. in Computer Science, Software Engineering, or related degree.",
+      "match_status": "MATCHED",
+      "explanation": "Candidate degree 'B.S. in Computer Science - Stanford University (2020)' satisfies education requirement.",
+      "evidence_ref": "EDU-DEG-01: 'B.S. in Computer Science - Stanford University (2020)'",
+      "confidence": 1.0
+    },
+    {
+      "requirement": "Experience with Docker, CI/CD pipelines, and AWS cloud deployment.",
+      "match_status": "MATCHED",
+      "explanation": "Matched skill token(s) 'aws, docker' in candidate skills list.",
+      "evidence_ref": "SKILLS-LIST: 'Python, FastAPI, Pydantic, PostgreSQL, Docker, AWS, REST APIs, Git, Pytest'",
+      "confidence": 1.0
+    },
+    {
+      "requirement": "Expert proficiency in Python, Pydantic, FastAPI, and PostgreSQL.",
+      "match_status": "MATCHED",
+      "explanation": "Matched skill token(s) 'fastapi, postgresql, pydantic, python' in candidate skills list.",
+      "evidence_ref": "SKILLS-LIST: 'Python, FastAPI, Pydantic, PostgreSQL, Docker, AWS, REST APIs, Git, Pytest'",
+      "confidence": 1.0
+    },
+    {
+      "requirement": "Proven track record building robust REST APIs and scalable backend microservices.",
+      "match_status": "MATCHED",
+      "explanation": "Matched skill token(s) 'apis, rest' in candidate skills list.",
+      "evidence_ref": "SKILLS-LIST: 'Python, FastAPI, Pydantic, PostgreSQL, Docker, AWS, REST APIs, Git, Pytest'",
+      "confidence": 1.0
+    },
+    {
+      "requirement": "Strong knowledge of unit testing, clean architecture, and deterministic data processing.",
+      "match_status": "MATCHED",
+      "explanation": "Recent candidate role 'Senior Python Engineer - CloudScale Solutions' aligns with requirement.",
+      "evidence_ref": "EXP-ROLE-01: 'Senior Python Engineer - CloudScale Solutions'",
+      "confidence": 1.0
+    }
+  ]
+}
